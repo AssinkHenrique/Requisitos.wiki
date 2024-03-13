@@ -1,5 +1,5 @@
 ### Henrique Assink Alcantara :trollface::trollface:
 
-**## Cursando:-**
+# **Cursando:-**
 ### Técnico em informática para internet 
 ### Ensino Médio
