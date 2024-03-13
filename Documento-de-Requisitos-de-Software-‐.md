@@ -12,31 +12,37 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 
 | Código | Requisito                                   | Prioridade               |
 |--------|---------------------------------------------|--------------------------|
-| RF01   | O sistema deve permitir o cadastro de aviões | (X) Essencial            |
-| RF02   | O sistema deve permitir o cadastro de voos   | (X) Essencial            |
-| RF03   | O sistema deve permitir o cadastro de fabricante | (X) Essencial         |
-| RF04   | O sistema deve permitir o cadastro de manutenção | (X) Essencial        |
-| RF05   | O sistema deve permitir a listagem de aviões | (X) Essencial           |
-| RF06   | O sistema deve permitir a listagem de voos   | (X) Essencial           |
-| RF07   | O sistema deve permitir a listagem de fabricante | (X) Essencial        |
-| RF08   | O sistema deve permitir a listagem de manutenção | (X) Essencial       |
+| RF01   | O sistema deve permitir o cadastro de aviões | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF02   | O sistema deve permitir o cadastro de voos   | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF03   | O sistema deve permitir o cadastro de fabricante | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF04   | O sistema deve permitir o cadastro de manutenção | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF05   | O sistema deve permitir a listagem de aviões | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF06   | O sistema deve permitir a listagem de voos   | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF07   | O sistema deve permitir a listagem de fabricante | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF08   | O sistema deve permitir a listagem de manutenção | (X) Essencial (   ) Desejável (   ) Opcional |
+
+Quadro 1 – Descrição das funções do subsistema Gerenciar informações de aviões
 
 ### 1.1.2 Lista de funções do subsistema Gerenciar informações de empregados
 
 | Código | Requisito                                   | Prioridade               |
 |--------|---------------------------------------------|--------------------------|
-| RF09   | O sistema deve permitir o cadastro de empregados | (X) Essencial          |
-| RF10   | O sistema deve permitir a listagem de empregados | (X) Essencial         |
+| RF09   | O sistema deve permitir o cadastro de empregados | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF10   | O sistema deve permitir a listagem de empregados | (X) Essencial (   ) Desejável (   ) Opcional |
+
+Quadro 2 – Descrição das funções do subsistema Gerenciar informações de empregados
 
 ### 1.1.3 Lista de funções do subsistema Gerenciar informações de pilotos
 
 | Código | Requisito                                   | Prioridade               |
 |--------|---------------------------------------------|--------------------------|
-| RF11   | O sistema deve permitir o cadastro de pilotos | (X) Essencial           |
-| RF12   | O sistema deve permitir o cadastro de modelos | (X) Essencial          |
-| RF13   | O sistema deve permitir a listagem de pilotos | (X) Essencial          |
-| RF14   | O sistema deve permitir a listagem de modelos | (X) Essencial          |
-| RF15   | O sistema deve permitir a exclusão de modelos | (X) Essencial          |
+| RF11   | O sistema deve permitir o cadastro de pilotos | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF12   | O sistema deve permitir o cadastro de modelos | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF13   | O sistema deve permitir a listagem de pilotos | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF14   | O sistema deve permitir a listagem de modelos | (X) Essencial (   ) Desejável (   ) Opcional |
+| RF15   | O sistema deve permitir a exclusão de modelos | (X) Essencial (   ) Desejável (   ) Opcional |
+
+Quadro 3 – Descrição das funções do subsistema Gerenciar informações de pilotos
 
 ## 1.2 Requisitos não funcionais
 
@@ -49,11 +55,15 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | SGBD                    | MySQL, versão 8.0 ou superior.    |
 | Linguagem de programação | Linguagem Java.                  |
 
+Quadro 4 – Descrição dos requisitos não funcionais de software
+
 ### 1.2.2 Requisitos de segurança
 
 | Requisito         | Descrição                                  |
 |-------------------|--------------------------------------------|
 | Controle de acesso | O sistema deve ter o controle de acesso por usuário/subsistema. |
+
+Quadro 5 – Descrição dos requisitos não funcionais de segurança
 
 ## 1.3 Requisitos de Negócio
 
@@ -65,3 +75,4 @@ Na sequência, são apresentados os requisitos de negócio responsáveis por des
 | RN02   | Carga máxima                | Os aviões de carga somente realizarão os voos quando possuírem a quantidade de carga para transporte igual a sua carga máxima. |
 | RN03   | Manutenção preventiva       | Todo avião deve receber uma checagem preventiva todo mês para conferência do seu estado geral. |
 
+Quadro 6 – Descrição das regras de negócio
