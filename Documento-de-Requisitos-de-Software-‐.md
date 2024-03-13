@@ -76,3 +76,12 @@ Na sequência, são apresentados os requisitos de negócio responsáveis por des
 | RN03   | Manutenção preventiva       | Todo avião deve receber uma checagem preventiva todo mês para conferência do seu estado geral. |
 
 Quadro 6 – Descrição das regras de negócio
+
+
+## Referências Bibliográficas
+
+1. Booch, G.; Jacobson, I; Rumbaugh, J. *The Unified Modelling Language User Guide.* 2. ed. Addison-Wesley, 2005.
+
+2. IEEE. *IEEE Recommended Practice for Software Requirements Specifications: IEEE Std 830-1998.* New York: Institute of Electrical and Electronics Engineers, 1998. Disponível em: [IEEE Std 830-1998](https://ieeexplore.ieee.org/document/720574). Acesso em: 02 set. 2021.
+
+3. Sommerville, Ian. *Engenharia de Software.* São Paulo: Addison-Wesley, 2003.
